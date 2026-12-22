@@ -1,14 +1,14 @@
-class chanu():
+class lanja():
     def __init__(self , input1 , input2 ):
         self.x = input1
         self.y = input2
 
-sex = chanu ("dengay", "lunchvodka")        
+sex = lanja ("dengay", "lunchvodka")        
 
 print(sex.x)
 print(sex.y)
 
-lust = chanu ("puku", "sulli")
+lust = lanja ("puku", "sulli")
 
 print(lust.x)
 print(lust.y)
