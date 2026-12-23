@@ -21,3 +21,4 @@ Covered and made a custom function i.e. simple calculator which perfomrs addtion
 Later discovered about floating point numbers which is also a data type and function denoted by float() 
 Modified the calc to work for floating point numbers or just simply decimals 
 Learnt about the Round off fucntion round() which rounds off the decimal to the nearest integer  
+current video time stamp David's lectures at 1:25:00 "floating point number" 
