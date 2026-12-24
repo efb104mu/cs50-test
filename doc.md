@@ -23,3 +23,6 @@ Modified the calc to work for floating point numbers or just simply decimals
 Learnt about the Round off fucntion round() which rounds off the decimal to the nearest integer  
 current video time stamp David's lectures at 1:25:00 "floating point number" 
 Resuming from 1:25:00
+Learning about how to create custom functions using def , created my own sge.py for fun 
+and mhello.py to create custom modified hello functions using def
+Pausing the video right now at 1:37:00
