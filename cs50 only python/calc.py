@@ -1,4 +1,8 @@
-X= int(input(" Please enter X value = ")) #Takes the input and converts into integer
-Y= int(input(" Please enter Y value = "))
+def main():
+    X = int(input("What's X ? "))
+    print("X sqaured is",square(X))
 
-print(X + Y)  # performs the said operation on integers 
+def square(n):
+   return n*n
+
+main()

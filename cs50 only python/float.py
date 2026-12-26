@@ -1,4 +1,20 @@
-X= float(input(" Please enter X value = ")) #Takes the input and converts into float
-Y= float(input(" Please enter Y value = "))
+#updating this float.py according to main function and all 
 
-print (round(X + Y)) # performs the said operation on the inputs and rounds off the numbers 
+
+def main():
+    X= int(input("Pick a value for X : "))
+    Y= int(input("Pick a value for Y : "))
+    Z= (add(X,Y))
+    print (f"First X added to Y is {Z}")
+    print (f"Now {Z} sqaured itself is",square(Z))
+
+def add(X,Y):
+    return (X + Y)
+
+def square(Z):
+    return (Z*Z)
+
+
+main()
+
+

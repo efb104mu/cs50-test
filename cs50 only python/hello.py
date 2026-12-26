@@ -1,9 +1,9 @@
-name = input ("whats your name? ").strip().title() #enter users name , strips , captilizes it
-first, last = name.split()
+def main():
+    name = input("What's your name: ")
+    hello(name)
+
+def hello(to="world"):
+    print("Hello !,",to)
 
 
-age = input ("Please enter your age ").strip() #enter users age , strips extra spaces
-
-
-print(f"hello, {first}! You are {age}yrs old") #gives users name and age 
-
+main()

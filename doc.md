@@ -26,3 +26,8 @@ Resuming from 1:25:00
 Learning about how to create custom functions using def , created my own sge.py for fun 
 and mhello.py to create custom modified hello functions using def
 Pausing the video right now at 1:37:00
+Resuming the video now from 1:37:00
+learnt about functions and main function .
+and about function calling an other function at the end and then defining the other function and returning the value to where its called . you can check this example at calc.py and an updated float.py
+so basically main() is a convention used by progammers you can name it anything the main function of it is to structured calling of other functions and then returning the value to the main from the said function
+now pausing the video at 1:50:40
