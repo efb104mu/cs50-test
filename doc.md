@@ -29,5 +29,10 @@ Pausing the video right now at 1:37:00
 Resuming the video now from 1:37:00
 learnt about functions and main function .
 and about function calling an other function at the end and then defining the other function and returning the value to where its called . you can check this example at calc.py and an updated float.py
-so basically main() is a convention used by progammers you can name it anything the main function of it is to structured calling of other functions and then returning the value to the main from the said function
+so basically main() is a convention used by progammers you can name it anything it's function is actually structured calling of other functions and then returning the value to the main from the said function
 now pausing the video at 1:50:40
+now resuming the video from 1:50:40
+teaches about conditionals . did the work in conditionals.py
+learnt about if , elif and else , video teaches on how more efficient the code can be even thou it gives simialr output . 
+learnt about and , or , equal to , not equal to ( !=) , greater than , less than and how to design the logic in such a way that the program always asks for less questions to reach the accurate output 
+Pausing the video at exactly 2:24:20 
